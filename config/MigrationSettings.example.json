@@ -1,0 +1,12 @@
+{
+  "$comment": "Reference template only. Current scripts use explicit command-line parameters and do not load this file.",
+  "GraphApiVersion": "v1.0",
+  "SourceTenantId": "",
+  "DestinationTenantId": "",
+  "TestTenantId": "",
+  "ExecutionMode": "Discovery",
+  "Authorization": {
+    "ProductionImportApproved": false,
+    "PrivilegedConsentApproved": false
+  }
+}

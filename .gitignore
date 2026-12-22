@@ -1,0 +1,15 @@
+# Generated migration data
+exports/*
+!exports/.gitkeep
+reports/*
+!reports/.gitkeep
+state/*
+!state/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Local PowerShell and editor data
+*.log
+*.bak
+*.tmp
+.vscode/
