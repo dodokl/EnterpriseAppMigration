@@ -76,7 +76,7 @@ SourceObjectId,SourceAppId,DisplayName,ApplicationType,MigrationWave,MigrationPr
 Run the following commands from the project folder:
 
 ```powershell
-Set-Location "c:\Users\JozefKalivoda\OneDrive - Elyvyn\Powershell\O2SK\EnterpriseAppMigration"
+Set-Location "c:\Powershell\Projektx\EnterpriseAppMigration"
 ```
 
 Set your tenant IDs:
